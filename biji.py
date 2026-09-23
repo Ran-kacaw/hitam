@@ -1,2 +1,2 @@
 print ("hello word")
-orint ("ambatubas")
+orint ("ambatubas ambasing")
